@@ -1,10 +1,10 @@
-# Brainwave
+# Lumina UI
 
 3D asset platform UI — an explore feed, asset viewer, editor tooling, and profiles — plus a companion design system.
 
 ## Overview
 
-Brainwave is a 3D asset platform interface built around browsing, viewing, and organizing 3D objects and materials. The app covers an explore feed (designs and animations), asset detail views with a viewer controller and toolbar, a create/editor flow, galleries, folders, comments, notifications, likes, and profile pages. The repo contains two Next.js applications: `app/` (the full platform UI with state management and media tooling) and `design-system/` (the standalone component library the app UI is built from).
+Lumina UI is a 3D asset platform interface built around browsing, viewing, and organizing 3D objects and materials. The app covers an explore feed (designs and animations), asset detail views with a viewer controller and toolbar, a create/editor flow, galleries, folders, comments, notifications, likes, and profile pages. The repo contains two Next.js applications: `app/` (the full platform UI with state management and media tooling) and `design-system/` (the standalone component library the app UI is built from).
 
 ## Tech Stack
 
@@ -67,4 +67,4 @@ design-system/           # Standalone component library
 
 ## License
 
-All rights reserved. Content and assets belong to their respective owners.
+© 2025–2026 Mustafa. All rights reserved.

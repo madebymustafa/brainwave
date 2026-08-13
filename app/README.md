@@ -1,4 +1,4 @@
-# Brainwave App
+# Lumina UI App
 
 3D asset platform UI — explore, view, edit, and organize 3D objects and materials.
 
@@ -59,4 +59,4 @@ types/                   # Shared type definitions
 
 ## License
 
-All rights reserved. Content and assets belong to their respective owners.
+© 2025–2026 Mustafa. All rights reserved.

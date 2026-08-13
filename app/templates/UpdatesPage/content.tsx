@@ -61,7 +61,7 @@ export const content = [
                     <strong>More Looks. More Control.</strong>
                 </p>
                 <p>
-                    We’ve expanded Brainwave’s material system with a fresh
+                    We’ve expanded Lumina UI’s material system with a fresh
                     batch of high-quality, ready-to-use surfaces — giving your
                     3D scenes richer textures and more personality without extra
                     work.
@@ -88,7 +88,7 @@ export const content = [
                     </li>
                     <li>
                         Custom Material Tweaks: Adjust color, reflectivity, and
-                        bump directly inside Brainwave
+                        bump directly inside Lumina UI
                     </li>
                 </ul>
                 <p>

@@ -29,7 +29,7 @@ const Login = ({ title, image, children }: Props) => (
             </button>
             <PanelMessage className="!absolute !bottom-14" />
             <div className="absolute left-0 right-0 bottom-5 text-center text-body-lg text-surface-01">
-                Try Brainwave 2.0 for free
+                Try Lumina UI for free
             </div>
         </div>
     </div>

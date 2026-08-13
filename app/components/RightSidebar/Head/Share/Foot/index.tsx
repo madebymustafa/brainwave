@@ -4,7 +4,7 @@ import Icon from "@/components/Icon";
 import { useClipboard } from "@/utils/clipboard";
 
 const Foot = () => {
-    const link = "https://brainwave.co/file/k373nH";
+    const link = "#";
     const { copy, isCopied } = useClipboard();
 
     const handleCopy = async () => {

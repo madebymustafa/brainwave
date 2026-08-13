@@ -12,7 +12,7 @@ const SignInPage = () => {
     const [password, setPassword] = useState("");
 
     return (
-        <Login title="Sign in to Brainwave" image="/images/login-pic-2.jpg">
+        <Login title="Sign in to Lumina UI" image="/images/login-pic-2.jpg">
             <Button className="w-full gap-2" isPrimary>
                 <Image
                     className="size-6 opacity-100"

@@ -1,10 +1,10 @@
-# Brainwave Design System
+# Lumina UI Design System
 
-Standalone React component library backing the Brainwave 3D asset platform UI.
+Standalone React component library backing the Lumina UI 3D asset platform UI.
 
 ## Overview
 
-A Next.js app that documents and renders the Brainwave UI kit. It contains roughly 60 components — from primitives like buttons, inputs, selects, and switches to platform-specific pieces like the view controller, toolbar, asset cards, comment pins, export menu, and the three sidebar variants. Each component ships with a dedicated doc page under `templates/` (colors, typography, icons, depths, inputs, menus, modals, sidebars, and more), making the library navigable as a reference site.
+A Next.js app that documents and renders the Lumina UI UI kit. It contains roughly 60 components — from primitives like buttons, inputs, selects, and switches to platform-specific pieces like the view controller, toolbar, asset cards, comment pins, export menu, and the three sidebar variants. Each component ships with a dedicated doc page under `templates/` (colors, typography, icons, depths, inputs, menus, modals, sidebars, and more), making the library navigable as a reference site.
 
 ## Tech Stack
 
@@ -49,4 +49,4 @@ public/                  # Static assets
 
 ## License
 
-All rights reserved. Content and assets belong to their respective owners.
+© 2025–2026 Mustafa. All rights reserved.

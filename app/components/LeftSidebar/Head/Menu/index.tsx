@@ -47,7 +47,7 @@ const Menu = () => {
         <>
             <MenuHeadless>
                 <MenuButton className="group flex items-center gap-2.5 text-title-str outline-0">
-                    Brainwave 2.0
+                    Lumina UI
                     <div className="flex justify-center items-center size-6 rounded-md transition-colors group-hover:bg-shade-07/5 group-[[data-open]]:bg-shade-07/5">
                         <Icon
                             className="!size-4 transition-transform group-[[data-open]]:rotate-180"

@@ -33,7 +33,7 @@ const HeaderSimple = ({ onOpen }: Props) => {
             <Button
                 isPrimary
                 as="a"
-                href="https://brainwave2-app.vercel.app/create"
+                href="#"
             >
                 Create
             </Button>

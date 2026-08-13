@@ -8,8 +8,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-    title: "Brainwave 2",
-    description: "Brainwave 2",
+    title: "Lumina UI",
+    description: "Lumina UI",
 };
 
 export default function RootLayout({
@@ -28,14 +28,14 @@ export default function RootLayout({
                 {/* Product Name */}
                 <meta
                     name="product-name"
-                    content="Brainwave 2.0 – AI-Powered 3D UI Kit"
+                    content="Lumina UI – AI-Powered 3D UI Kit"
                 />
                 {/* Twitter Card data */}
                 <meta name="twitter:card" content="summary" />
                 <meta name="twitter:site" content="@madebymustafa" />
                 <meta
                     name="twitter:title"
-                    content="Brainwave 2.0 – AI-Powered 3D UI Kit"
+                    content="Lumina UI – AI-Powered 3D UI Kit"
                 />
                 <meta
                     name="twitter:description"
@@ -49,7 +49,7 @@ export default function RootLayout({
                 {/* Open Graph data for Facebook */}
                 <meta
                     property="og:title"
-                    content="Brainwave 2.0 – AI-Powered 3D UI Kit"
+                    content="Lumina UI – AI-Powered 3D UI Kit"
                 />
                 <meta property="og:type" content="Article" />
                 <meta
@@ -65,13 +65,13 @@ export default function RootLayout({
                 />
                 <meta
                     property="og:site_name"
-                    content="Brainwave 2.0 – AI-Powered 3D UI Kit"
+                    content="Lumina UI – AI-Powered 3D UI Kit"
                 />
                 <meta property="fb:admins" content="132951670226590" />
                 {/* Open Graph data for LinkedIn */}
                 <meta
                     property="og:title"
-                    content="Brainwave 2.0 – AI-Powered 3D UI Kit"
+                    content="Lumina UI – AI-Powered 3D UI Kit"
                 />
                 <meta
                     property="og:url"
@@ -87,7 +87,7 @@ export default function RootLayout({
                 {/* Open Graph data for Pinterest */}
                 <meta
                     property="og:title"
-                    content="Brainwave 2.0 – AI-Powered 3D UI Kit"
+                    content="Lumina UI – AI-Powered 3D UI Kit"
                 />
                 <meta
                     property="og:url"

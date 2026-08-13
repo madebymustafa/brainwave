@@ -8,7 +8,7 @@ import Field from "../Field";
 
 const Profile = () => {
     const [privateProfile, setPrivateProfile] = useState(false);
-    const [link, setLink] = useState("brainwave.app/@username");
+    const [link, setLink] = useState("lumina-ui.app/@username");
     const [preview, setPreview] = useState<string | null>(
         "/images/avatars/1.png"
     );

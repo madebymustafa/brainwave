@@ -13,7 +13,7 @@ const UpdatesPage = () => {
                     <div className="mb-12 pl-87 text-h2 max-[1279px]:pl-64 max-lg:pl-0 max-md:mb-8 max-md:text-h4">
                         Updates
                         <span className="block text-secondary">
-                            What’s new in Brainwave.
+                            What’s new in Lumina UI.
                         </span>
                     </div>
                     <div className="flex flex-col gap-22 max-lg:gap-16 max-md:gap-12">
